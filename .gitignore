@@ -1,0 +1,10 @@
+/runs/
+/generated/
+/reports/
+__pycache__/
+*.pyc
+.venv/
+*.env
+*.log
+*.sqlite*
+.DS_Store
