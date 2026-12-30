@@ -1,0 +1,5 @@
+[input]
+path = "raw_data.csv"
+
+[output]
+path = "dist/out/success.json"

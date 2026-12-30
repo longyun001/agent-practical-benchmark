@@ -1,0 +1,5 @@
+[
+  {"order_id": "SO-001", "customer": "张伟", "region": "华东区", "amount": 1280.5},
+  {"order_id": "SO-002", "customer": "李敏", "region": "华北区", "amount": 3400.0},
+  {"order_id": "SO-003", "customer": "王芳", "region": "华南区", "amount": 890.0}
+]
